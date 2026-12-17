@@ -2,7 +2,7 @@
   "https://www.bafta.org/programmes/bafta-student-awards/": {
     "name": "BAFTA Student Awards",
     "url": "https://www.bafta.org/programmes/bafta-student-awards/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": null,
     "changed": false,
     "status": "manual",
@@ -13,7 +13,7 @@
   "https://whatson.bfi.org.uk/lff/Online/default.asp": {
     "name": "BFI Future Film Festival",
     "url": "https://whatson.bfi.org.uk/lff/Online/default.asp",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": null,
     "changed": false,
     "status": "manual",
@@ -24,18 +24,18 @@
   "https://www.bfxfestival.com/": {
     "name": "BFX Festival",
     "url": "https://www.bfxfestival.com/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-16T02:12:15.377Z",
     "changed": false,
-    "status": "error",
+    "status": "ok",
     "httpStatus": 200,
     "contentHash": "ecaa88e0a49f3d10908334de274692c46cb6f08691f195956f3c7e7993f8b7a3",
-    "error": "fetch failed"
+    "error": null
   },
   "https://liaf.org.uk/entries": {
     "name": "London International Animation Festival (LIAF)",
     "url": "https://liaf.org.uk/entries",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-10-08T13:19:05.610Z",
     "changed": false,
     "status": "ok",
@@ -46,18 +46,18 @@
   "https://www.sheffdocfest.com/": {
     "name": "Sheffield Doc/Fest",
     "url": "https://www.sheffdocfest.com/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-15T01:22:46.247Z",
-    "changed": false,
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
+    "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "92aa556a9cbe82cf859a2e86521559284e17987726cae1a8c2cb03d0275cff9a",
+    "contentHash": "6764787abb237b739d005bd6bdef0ab1c0a922dbfd3306fbdd7466f2318096b7",
     "error": null
   },
   "https://griersontrust.org/grierson-awards/": {
     "name": "Grierson Awards",
     "url": "https://griersontrust.org/grierson-awards/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": null,
     "changed": false,
     "status": "ok",
@@ -68,18 +68,18 @@
   "https://animex.tees.ac.uk/": {
     "name": "Animex",
     "url": "https://animex.tees.ac.uk/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
     "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "32c248cf36ba1231a4c3bd9116775ca7ac6ca12aa74bd95acc7864eb7a434484",
+    "contentHash": "45691f6a413f797290b56c431e11207dfe5d4f744dbfb2944456e07ef5ad72a9",
     "error": null
   },
   "https://www.annecyfestival.com/en/take-part/submit-film": {
     "name": "Annecy (Graduation Films)",
     "url": "https://www.annecyfestival.com/en/take-part/submit-film",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-26T16:45:50.343Z",
     "changed": false,
     "status": "ok",
@@ -90,7 +90,7 @@
   "https://www.festival-cannes.com/en/take-part/submit-a-film/la-cinef-rules-and-regulations/": {
     "name": "La Cinef (Cannes)",
     "url": "https://www.festival-cannes.com/en/take-part/submit-a-film/la-cinef-rules-and-regulations/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-06-17T11:15:18.338Z",
     "changed": false,
     "status": "http_error",
@@ -101,7 +101,7 @@
   "https://www.animafest.hr/en": {
     "name": "Animafest Zagreb",
     "url": "https://www.animafest.hr/en",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-02T15:37:14.418Z",
     "changed": false,
     "status": "ok",
@@ -112,7 +112,7 @@
   "https://clermont-filmfest.org/": {
     "name": "Clermont-Ferrand International Short Film Festival",
     "url": "https://clermont-filmfest.org/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-10T22:26:58.003Z",
     "changed": false,
     "status": "ok",
@@ -123,18 +123,18 @@
   "https://www.idfa.nl/": {
     "name": "IDFA (International Documentary Film Festival Amsterdam)",
     "url": "https://www.idfa.nl/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
     "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "77aa96eb326c9c83ba240edae8d50ffb08439b0d4b307f034ffdf5a38154012b",
+    "contentHash": "568efb3606e2e4978385c260e1707a2ec9a81be207bfcb9d3c0c5d2f133fb8ce",
     "error": null
   },
   "https://www.berlinale.de/en/festival/sections/generation.html": {
     "name": "Berlinale Generation",
     "url": "https://www.berlinale.de/en/festival/sections/generation.html",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-23T17:56:20.589Z",
     "changed": false,
     "status": "ok",
@@ -145,7 +145,7 @@
   "https://www.oscars.org/saa": {
     "name": "Student Academy Awards",
     "url": "https://www.oscars.org/saa",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-24T17:31:33.843Z",
     "changed": false,
     "status": "ok",
@@ -156,7 +156,7 @@
   "https://s2025.siggraph.org/": {
     "name": "ACM SIGGRAPH (SRC)",
     "url": "https://s2025.siggraph.org/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-10-03T11:33:40.495Z",
     "changed": false,
     "status": "ok",
@@ -167,7 +167,7 @@
   "https://asia.siggraph.org/": {
     "name": "SIGGRAPH Asia",
     "url": "https://asia.siggraph.org/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-27T16:30:53.618Z",
     "changed": false,
     "status": "ok",
@@ -178,7 +178,7 @@
   "https://www.psfilmfest.org/shortfest": {
     "name": "Palm Springs ShortFest",
     "url": "https://www.psfilmfest.org/shortfest",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-26T16:45:50.343Z",
     "changed": false,
     "status": "ok",
@@ -189,18 +189,18 @@
   "https://tribecafilm.com/festival": {
     "name": "Tribeca Festival",
     "url": "https://tribecafilm.com/festival",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
     "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "9b3650932542460720e1c3ac44c5a65b960218b08229943fbed00b90b67a264a",
+    "contentHash": "7177aadd8703659ad9fe962e06a247ef527a56c491e72979b250b8eaafeaca07",
     "error": null
   },
   "https://www.animationfestival.ca/": {
     "name": "Ottawa Int'l Animation Festival",
     "url": "https://www.animationfestival.ca/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-16T02:12:15.377Z",
     "changed": false,
     "status": "ok",
@@ -211,7 +211,7 @@
   "https://hotdocs.ca/": {
     "name": "Hot Docs",
     "url": "https://hotdocs.ca/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-11T23:16:22.283Z",
     "changed": false,
     "status": "ok",
@@ -222,7 +222,7 @@
   "https://sicaf.org/": {
     "name": "SICAF",
     "url": "https://sicaf.org/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": null,
     "changed": false,
     "status": "error",
@@ -233,7 +233,7 @@
   "https://j-mediaarts.jp/": {
     "name": "文化庁メディア芸術祭",
     "url": "https://j-mediaarts.jp/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": null,
     "changed": false,
     "status": "ok",
@@ -244,7 +244,7 @@
   "https://nya-award.jp/": {
     "name": "学生CGコンテスト",
     "url": "https://nya-award.jp/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-10T22:26:58.003Z",
     "changed": false,
     "status": "ok",
@@ -255,7 +255,7 @@
   "https://www.tbs.co.jp/digicon/": {
     "name": "DigiCon6 ASIA",
     "url": "https://www.tbs.co.jp/digicon/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-19T15:38:37.692Z",
     "changed": false,
     "status": "ok",
@@ -266,9 +266,9 @@
   "https://www.shortshorts.org/": {
     "name": "SSFF & ASIA",
     "url": "https://www.shortshorts.org/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-12-16T17:02:23.364Z",
-    "changed": true,
+    "changed": false,
     "status": "ok",
     "httpStatus": 200,
     "contentHash": "e276eefdaaa40e5706e4f6dda5c67996b8b6c446a2fd796119567ca1388830ca",
@@ -277,18 +277,18 @@
   "https://www.yidff.jp/": {
     "name": "山形国際ドキュメンタリー映画祭",
     "url": "https://www.yidff.jp/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-16T02:12:15.377Z",
-    "changed": false,
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
+    "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "6e9f014c29de6ff93393fbc0081f6a2de312ee0733daf13427b65b36ac8e2647",
+    "contentHash": "cc7a924a493c312804e5eaf3454e6685c4ef814f7d3b310b7aea0a4b32679421",
     "error": null
   },
   "https://kc-i.jp/activity/award/isca/2025/": {
     "name": "ISCA",
     "url": "https://kc-i.jp/activity/award/isca/2025/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-24T17:31:33.843Z",
     "changed": false,
     "status": "ok",
@@ -299,7 +299,7 @@
   "https://pff.jp/": {
     "name": "ぴあフィルムフェスティバル(PFF)",
     "url": "https://pff.jp/",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
     "changedAt": "2026-11-09T16:01:42.090Z",
     "changed": false,
     "status": "ok",
@@ -310,12 +310,12 @@
   "https://www.therookies.co/rookieawards": {
     "name": "The Rookies (Rookie Awards)",
     "url": "https://www.therookies.co/rookieawards",
-    "checkedAt": "2026-12-16T17:02:23.364Z",
-    "changedAt": "2026-12-16T17:02:23.364Z",
+    "checkedAt": "2026-12-17T12:51:06.925Z",
+    "changedAt": "2026-12-17T12:51:06.925Z",
     "changed": true,
     "status": "ok",
     "httpStatus": 200,
-    "contentHash": "e2653c99182ddec8bc02a29bf80b65758c11a131917189e4ecc3b31c5116e458",
+    "contentHash": "e61a9807913fcbd479b824ef010e2edcb5dec34fa3e806587e92654d2665bb08",
     "error": null
   }
 }
